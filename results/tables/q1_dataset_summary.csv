@@ -1,0 +1,13 @@
+Property,Value
+Source,"UCI ML Repository, Bank Marketing (bank-additional-full.csv)"
+Domain,"Portuguese bank telephone marketing campaigns, May 2008 - Nov 2010"
+Rows (raw),"41,188"
+Input columns,"20 (10 numeric, 10 categorical)"
+Target,y: subscribed to a term deposit (yes / no)
+Positive class share,11.27%
+NaN cells,0
+'unknown' cells (categorical),"12,718"
+Exact duplicate rows,12
+Duplicate feature vectors ignoring `duration` (target excluded),"2,021"
+Identical-feature groups with conflicting labels,237
+Rows after removing exact duplicates,"41,176"

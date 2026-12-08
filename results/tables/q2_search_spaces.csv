@@ -1,0 +1,15 @@
+model,hyperparameter,values
+Logistic regression,C,"0.001, 0.01, 0.1, 1.0, 10.0, 100.0"
+Logistic regression,class_weight,"None, balanced"
+Naive Bayes,prep,(representation)
+Naive Bayes,clf,GaussianNB
+Naive Bayes,var_smoothing,"1e-09, 1e-06, 0.001, 0.1"
+Naive Bayes,priors,"None, [0.5, 0.5]"
+Naive Bayes,prep,(representation)
+Naive Bayes,prep__num__bin__n_bins,"3, 5, 10"
+Naive Bayes,clf,CategoricalNB
+Naive Bayes,alpha,"0.1, 0.5, 1.0, 2.0"
+Naive Bayes,fit_prior,"True, False"
+k-NN,n_neighbors,"5, 15, 31, 61"
+k-NN,weights,"uniform, distance"
+k-NN,ratio,"0.0, 1.0"

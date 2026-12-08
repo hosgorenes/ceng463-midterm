@@ -1,0 +1,11 @@
+feature,n_unique,NaN,min,median,max,skew,IQR_outliers,flags
+age,78,0,17.0,38.0,98.0,0.7846968157646645,469,
+campaign,42,0,1.0,2.0,56.0,4.762506697067007,2406,heavy right tail
+pdays,27,0,0.0,999.0,999.0,-4.922189916418163,1515,sentinel 999 in 96.3% of rows; heavy right tail
+previous,8,0,0.0,0.0,7.0,3.832042242861185,5625,heavy right tail
+emp.var.rate,10,0,-3.4,1.1,1.4,-0.724095549247256,0,"|r|>0.9 with euribor3m, nr.employed"
+cons.price.idx,26,0,92.201,93.749,94.767,-0.23088765135788,0,
+cons.conf.idx,26,0,-50.8,-41.8,-26.9,0.3031798587481924,447,
+euribor3m,316,0,0.634,4.857,5.045,-0.7091879563778315,0,"|r|>0.9 with emp.var.rate, nr.employed"
+nr.employed,11,0,4963.6,5191.0,5228.1,-1.044262407089076,0,"|r|>0.9 with emp.var.rate, euribor3m"
+duration,1544,0,0.0,180.0,4918.0,3.2631412552628314,2963,heavy right tail; post-outcome: known only after the call ends (UCI note) -> target leakage

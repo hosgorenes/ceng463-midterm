@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+model & cv\_macro\_f1 & cv\_macro\_f1\_sd & val\_accuracy & val\_macro\_f1 & val\_f1\_pos & val\_roc\_auc & val\_pr\_auc & train\_seconds & inference\_ms\_per\_1000 \\
+\midrule
+Decision tree & 0.6983 & 0.0075 & 0.8600 & 0.7011 & 0.4832 & 0.7831 & 0.3916 & 0.1136 & 3.4539 \\
+Random forest & 0.7052 & 0.0064 & 0.8653 & 0.7105 & 0.4989 & 0.7975 & 0.4556 & 5.4269 & 31.3669 \\
+AdaBoost & 0.6962 & 0.0068 & 0.8697 & 0.6921 & 0.4584 & 0.7833 & 0.3845 & 1.3532 & 9.3303 \\
+Gradient boosting & 0.6801 & 0.0079 & 0.8417 & 0.6927 & 0.4788 & 0.8136 & 0.4642 & 6.7296 & 10.6495 \\
+Naive Bayes (Q2 reference) & 0.6870 & 0.0067 & 0.8492 & 0.6878 & 0.4633 & 0.7895 & 0.4176 & 0.0936 & 4.9287 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,9 @@
+leaf,rule,predicted,n_train,train_yes_rate,n_val,val_yes_rate
+7,nr.employed <= 5088 AND poutcome in {success} AND emp.var.rate > -2.35,yes,389,0.794344473007712,139,0.7050359712230215
+6,nr.employed <= 5088 AND poutcome in {success} AND emp.var.rate <= -2.35,yes,289,0.6332179930795848,85,0.7176470588235294
+11,nr.employed > 5088 AND cons.conf.idx <= -46.65 AND euribor3m > 1.525,yes,141,0.48936170212765956,62,0.4032258064516129
+3,"nr.employed <= 5088 AND poutcome in {failure, nonexistent} AND contact in {cellular}",yes,1959,0.3823379275140378,648,0.39197530864197533
+4,"nr.employed <= 5088 AND poutcome in {failure, nonexistent} AND contact in {telephone}",yes,358,0.23184357541899442,120,0.175
+10,nr.employed > 5088 AND cons.conf.idx <= -46.65 AND euribor3m <= 1.525,yes,1486,0.17160161507402422,480,0.21041666666666667
+13,nr.employed > 5088 AND cons.conf.idx > -46.65 AND cons.price.idx <= 93.96,no,12826,0.06790893497583035,4280,0.06752336448598131
+14,nr.employed > 5088 AND cons.conf.idx > -46.65 AND cons.price.idx > 93.96,no,7257,0.036378668871434476,2421,0.032631144155307726

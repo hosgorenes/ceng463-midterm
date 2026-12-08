@@ -1,0 +1,8 @@
+feature_a,feature_b,pearson_r
+total_bedrooms,households,0.9793993527694163
+total_rooms,total_bedrooms,0.9315462999468395
+longitude,latitude,-0.9250046430334639
+total_rooms,households,0.9214409880896219
+population,households,0.9068406743022618
+total_bedrooms,population,0.8773399087115306
+total_rooms,population,0.8532190105162112

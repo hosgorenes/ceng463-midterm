@@ -1,0 +1,8 @@
+model,"uniform Dirichlet(1,...,1)",around defaults Dirichlet(20 w),"rank normalisation, default weights",rank-normalised winner at default weights
+Logistic regression,0.0116,0.0,0.0,--
+Naive Bayes,0.1023,0.0206,0.0,--
+k-NN,0.0,0.0,0.0,--
+Decision tree,0.885,0.9759,1.0,selected
+Random forest,0.0011,0.0035,0.0,--
+AdaBoost,0.0,0.0,0.0,--
+Gradient boosting,0.0,0.0,0.0,--

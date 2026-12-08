@@ -1,0 +1,12 @@
+\begin{tabular}{ll>{\raggedright\arraybackslash}p{5.5cm}rrrrrr}
+\toprule
+id & validity & procedure & cv\_roc\_auc & val\_roc\_auc & cv\_pr\_auc & val\_pr\_auc & cv\_macro\_f1 & val\_macro\_f1 \\
+\midrule
+V1 & VALID & pipeline inside CV & 0.7849 & 0.8024 & 0.4441 & 0.4480 & 0.6770 & 0.6820 \\
+V2 & VALID & SelectKBest(k=10) inside CV & 0.7725 & 0.7869 & 0.4245 & 0.4288 & 0.6281 & 0.6355 \\
+I2 & INVALID & prep + SelectKBest fitted on all rows before CV & 0.7763 & 0.7869 & 0.4289 & 0.4288 & 0.6296 & 0.6355 \\
+V3 & VALID & target encoding of date x job key, cross-fitted inside CV & 0.7868 & 0.8036 & 0.4458 & 0.4524 & 0.6780 & 0.6838 \\
+I3 & INVALID & target mean of date x job key computed on all rows & 0.8709 & 0.6507 & 0.6515 & 0.3083 & 0.7464 & 0.6350 \\
+I4 & INVALID & post-outcome feature duration included & 0.9367 & 0.9366 & 0.5868 & 0.5895 & 0.7524 & 0.7468 \\
+\bottomrule
+\end{tabular}

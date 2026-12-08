@@ -1,0 +1,11 @@
+feature,levels,NaN,unknown,most_frequent,top_share,flags
+job,12,0,330,admin.,0.25303486452364765,
+marital,4,0,80,married,0.6052248227639119,
+education,8,0,1731,university.degree,0.29542585218995826,
+default,3,0,8597,no,0.7912013207730407,rare level(s): yes (3); 'unknown' 20.9%
+housing,3,0,990,yes,0.5238418956977761,
+loan,3,0,990,no,0.8242692046227057,
+contact,2,0,0,cellular,0.6347479848499563,
+month,10,0,0,may,0.3342963970088375,calendar field without year
+day_of_week,5,0,0,thu,0.2093570942993105,calendar field without year
+poutcome,3,0,0,nonexistent,0.8634310964358551,

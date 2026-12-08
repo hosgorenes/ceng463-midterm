@@ -1,0 +1,24 @@
+\begin{tabular}{lll}
+\toprule
+model & hyperparameter & values \\
+\midrule
+Decision tree & criterion & gini, entropy \\
+Decision tree & max\_depth & 3, 5, 8, 12, None \\
+Decision tree & min\_samples\_leaf & 1, 10, 50, 100 \\
+Decision tree & ccp\_alpha & 0.0, 0.0001, 0.001 \\
+Decision tree & class\_weight & None, balanced \\
+Random forest & max\_depth & 10, None \\
+Random forest & max\_features & sqrt, 0.5 \\
+Random forest & min\_samples\_leaf & 1, 10 \\
+Random forest & class\_weight & None, balanced\_subsample \\
+AdaBoost & n\_estimators & 100, 300 \\
+AdaBoost & learning\_rate & 0.1, 0.5, 1.0 \\
+AdaBoost & class\_weight & None, balanced \\
+Gradient boosting & n\_estimators & 100, 300 \\
+Gradient boosting & learning\_rate & 0.05, 0.1, 0.2 \\
+Gradient boosting & class\_weight & None, balanced \\
+Random forest & n\_estimators (fixed in search) & 150 \\
+AdaBoost & base learner (fixed) & decision stump (max\_depth=1) \\
+Gradient boosting & max\_depth (fixed) & 3 \\
+\bottomrule
+\end{tabular}

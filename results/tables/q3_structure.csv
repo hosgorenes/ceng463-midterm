@@ -1,0 +1,10 @@
+Check,Result
+Rows / columns,"20,640 / 10"
+Missing total_bedrooms,207 (1.00%)
+Other missing cells,0
+Exact duplicate rows,0
+"Target at cap (>= 500,001 USD)",965 (4.68%)
+housing_median_age at max (52),1273
+median_income at max,49 (max = 15.0001)
+ocean_proximity levels,"<1H OCEAN (9136), INLAND (6551), NEAR OCEAN (2658), NEAR BAY (2290), ISLAND (5)"
+Partitions (train / val / test),"12,384 / 4,128 / 4,128"

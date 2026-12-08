@@ -1,0 +1,10 @@
+# Versions used to execute and verify the supplied notebooks (Python 3.13.5).
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+scipy==1.17.0
+matplotlib==3.10.8
+joblib==1.5.3
+notebook==7.5.3
+nbconvert==7.17.1
+ipykernel==7.2.0

@@ -1,0 +1,8 @@
+model,hyperparameter,values
+Ridge,alpha,"25 log-spaced values, 0.01 .. 1e+04"
+Lasso,alpha,"29 log-spaced values, 0.1 .. 1e+05"
+Decision tree,max_depth,"4, 6, 8, 10, 12, 15, None"
+Decision tree,min_samples_leaf,"1, 5, 10, 20, 50"
+Random forest,max_depth,"12, None"
+Random forest,max_features,"0.33, 0.6"
+Random forest,min_samples_leaf,"1, 3"

@@ -1,0 +1,8 @@
+candidate,family,frozen_hyperparameters,tuning_cv_macro_f1
+Logistic regression,linear / probabilistic,"C=100.0, class_weight=balanced",0.6771740614906917
+Naive Bayes,probabilistic,"clf=CategoricalNB, alpha=2.0, fit_prior=True, num__bin__n_bins=10",0.6870350391766572
+k-NN,instance-based,"estimator__n_neighbors=5, estimator__weights=uniform, ratio=0.0",0.6580710345741747
+Decision tree,single tree,"ccp_alpha=0.0, class_weight=balanced, criterion=entropy, max_depth=5, min_samples_leaf=10",0.6983133674800001
+Random forest,ensemble (bagging),"class_weight=balanced_subsample, max_depth=None, max_features=0.5, min_samples_leaf=10",0.705163974876543
+AdaBoost,ensemble (boosting),"class_weight=balanced, estimator__learning_rate=0.1, estimator__n_estimators=100",0.6962365942911817
+Gradient boosting,ensemble (boosting),"class_weight=balanced, estimator__learning_rate=0.05, estimator__n_estimators=300",0.6801403605873626

@@ -1,0 +1,14 @@
+\begin{tabular}{r>{\raggedright\arraybackslash}p{5.5cm}lrrrr}
+\toprule
+leaf & rule & predicted & n\_train & train\_yes\_rate & n\_val & val\_yes\_rate \\
+\midrule
+7 & nr.employed <= 5088 AND poutcome in \{success\} AND emp.var.rate > -2.35 & yes & 389 & 0.794 & 139 & 0.705 \\
+6 & nr.employed <= 5088 AND poutcome in \{success\} AND emp.var.rate <= -2.35 & yes & 289 & 0.633 & 85 & 0.718 \\
+11 & nr.employed > 5088 AND cons.conf.idx <= -46.65 AND euribor3m > 1.525 & yes & 141 & 0.489 & 62 & 0.403 \\
+3 & nr.employed <= 5088 AND poutcome in \{failure, nonexistent\} AND contact in \{cellular\} & yes & 1{,}959 & 0.382 & 648 & 0.392 \\
+4 & nr.employed <= 5088 AND poutcome in \{failure, nonexistent\} AND contact in \{telephone\} & yes & 358 & 0.232 & 120 & 0.175 \\
+10 & nr.employed > 5088 AND cons.conf.idx <= -46.65 AND euribor3m <= 1.525 & yes & 1{,}486 & 0.172 & 480 & 0.210 \\
+13 & nr.employed > 5088 AND cons.conf.idx > -46.65 AND cons.price.idx <= 93.96 & no & 12{,}826 & 0.068 & 4{,}280 & 0.068 \\
+14 & nr.employed > 5088 AND cons.conf.idx > -46.65 AND cons.price.idx > 93.96 & no & 7{,}257 & 0.036 & 2{,}421 & 0.033 \\
+\bottomrule
+\end{tabular}

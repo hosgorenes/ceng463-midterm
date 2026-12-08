@@ -1,0 +1,21 @@
+\begin{tabular}{lrrrrrl}
+\toprule
+feature & OLS & Ridge a=0.1 & Ridge 1-SE a=316 & Lasso a=0.439 & Lasso 1-SE a=720 & correlated\_group \\
+\midrule
+longitude & -55051.9 & -55049.6 & -34934.3 & -55045.5 & -39583.1 & False \\
+latitude & -55585.2 & -55585.0 & -34972.2 & -55580.2 & -40410.4 & False \\
+housing\_median\_age & 13693.6 & 13694.6 & 14020.0 & 13693.4 & 13381.5 & False \\
+total\_rooms & -14718.7 & -14714.0 & -5397.3 & -14709.6 & -0.0 & True \\
+total\_bedrooms & 44277.9 & 44280.0 & 27582.0 & 44273.2 & 29851.0 & True \\
+population & -42335.4 & -42334.4 & -36445.5 & -42332.2 & -37004.8 & True \\
+households & 17088.4 & 17080.8 & 19338.0 & 17081.2 & 12138.7 & True \\
+median\_income & 74795.7 & 74793.4 & 71702.9 & 74793.2 & 71341.2 & False \\
+ocean\_proximity\_<1H OCEAN & -34436.8 & -32741.0 & 11048.4 & 0.0 & 0.0 & False \\
+ocean\_proximity\_INLAND & -72746.2 & -71050.2 & -37284.8 & -38312.7 & -47436.4 & False \\
+ocean\_proximity\_ISLAND & 2e+05 & 2e+05 & 1463.5 & 2e+05 & 0.0 & False \\
+ocean\_proximity\_NEAR BAY & -39775.8 & -38075.1 & 7977.9 & -5331.4 & 0.0 & False \\
+ocean\_proximity\_NEAR OCEAN & -29436.7 & -27739.7 & 16795.0 & 4997.6 & 2125.6 & False \\
+non-zero coefficients & 13.0 & 13.0 & 13.0 & 12.0 & 9.0 & False \\
+validation RMSE & 68645.3 & 68636.6 & 68870.9 & 68642.3 & 68821.1 & False \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,4 @@
+variant,used_by,numeric_steps,categorical_steps,n_features_out
+linear,"Logistic regression, k-NN, Gaussian NB",impute -> scale,impute -> onehot,63
+tree,"Decision tree, Random forest, AdaBoost, Gradient boosting",impute,impute -> ordinal,20
+categorical,Categorical NB,impute -> bin,impute -> ordinal -> shift,20

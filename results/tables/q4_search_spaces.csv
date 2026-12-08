@@ -1,0 +1,19 @@
+model,hyperparameter,values
+Decision tree,criterion,"gini, entropy"
+Decision tree,max_depth,"3, 5, 8, 12, None"
+Decision tree,min_samples_leaf,"1, 10, 50, 100"
+Decision tree,ccp_alpha,"0.0, 0.0001, 0.001"
+Decision tree,class_weight,"None, balanced"
+Random forest,max_depth,"10, None"
+Random forest,max_features,"sqrt, 0.5"
+Random forest,min_samples_leaf,"1, 10"
+Random forest,class_weight,"None, balanced_subsample"
+AdaBoost,n_estimators,"100, 300"
+AdaBoost,learning_rate,"0.1, 0.5, 1.0"
+AdaBoost,class_weight,"None, balanced"
+Gradient boosting,n_estimators,"100, 300"
+Gradient boosting,learning_rate,"0.05, 0.1, 0.2"
+Gradient boosting,class_weight,"None, balanced"
+Random forest,n_estimators (fixed in search),150
+AdaBoost,base learner (fixed),decision stump (max_depth=1)
+Gradient boosting,max_depth (fixed),3

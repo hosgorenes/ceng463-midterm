@@ -1,0 +1,13 @@
+\begin{tabular}{ll>{\raggedright\arraybackslash}p{5.5cm}r}
+\toprule
+candidate & family & frozen\_hyperparameters & tuning\_cv\_macro\_f1 \\
+\midrule
+Logistic regression & linear / probabilistic & C=100.0, class\_weight=balanced & 0.6772 \\
+Naive Bayes & probabilistic & clf=CategoricalNB, alpha=2.0, fit\_prior=True, num\_\_bin\_\_n\_bins=10 & 0.6870 \\
+k-NN & instance-based & estimator\_\_n\_neighbors=5, estimator\_\_weights=uniform, ratio=0.0 & 0.6581 \\
+Decision tree & single tree & ccp\_alpha=0.0, class\_weight=balanced, criterion=entropy, max\_depth=5, min\_samples\_leaf=10 & 0.6983 \\
+Random forest & ensemble (bagging) & class\_weight=balanced\_subsample, max\_depth=None, max\_features=0.5, min\_samples\_leaf=10 & 0.7052 \\
+AdaBoost & ensemble (boosting) & class\_weight=balanced, estimator\_\_learning\_rate=0.1, estimator\_\_n\_estimators=100 & 0.6962 \\
+Gradient boosting & ensemble (boosting) & class\_weight=balanced, estimator\_\_learning\_rate=0.05, estimator\_\_n\_estimators=300 & 0.6801 \\
+\bottomrule
+\end{tabular}

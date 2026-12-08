@@ -1,0 +1,14 @@
+\begin{tabular}{llrrr}
+\toprule
+model & scaling & cv\_macro\_f1 & cv\_macro\_f1\_sd & cv\_roc\_auc \\
+\midrule
+Logistic regression (C=1, balanced) & standardised & 0.6770 & 0.0066 & 0.7849 \\
+Logistic regression (C=1, balanced) & raw & 0.6766 & 0.0065 & 0.7849 \\
+k-NN (k=15) & standardised & 0.6481 & 0.0115 & 0.7551 \\
+k-NN (k=15) & raw & 0.6216 & 0.0091 & 0.7512 \\
+Gaussian NB & standardised & 0.6525 & 0.0064 & 0.7632 \\
+Gaussian NB & raw & 0.6733 & 0.0055 & 0.7633 \\
+Decision tree (depth 6) & standardised & 0.6431 & 0.0155 & 0.7713 \\
+Decision tree (depth 6) & raw & 0.6431 & 0.0155 & 0.7713 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrrrrr>{\raggedright\arraybackslash}p{5.5cm}}
+\toprule
+feature & n\_unique & NaN & min & median & max & skew & IQR\_outliers & flags \\
+\midrule
+age & 78 & 0 & 17.000 & 38.000 & 98.000 & 0.785 & 469 &  \\
+campaign & 42 & 0 & 1.000 & 2.000 & 56.000 & 4.763 & 2{,}406 & heavy right tail \\
+pdays & 27 & 0 & 0.000 & 999.000 & 999.000 & -4.922 & 1{,}515 & sentinel 999 in 96.3\% of rows; heavy right tail \\
+previous & 8 & 0 & 0.000 & 0.000 & 7.000 & 3.832 & 5{,}625 & heavy right tail \\
+emp.var.rate & 10 & 0 & -3.400 & 1.100 & 1.400 & -0.724 & 0 & |r|>0.9 with euribor3m, nr.employed \\
+cons.price.idx & 26 & 0 & 92.201 & 93.749 & 94.767 & -0.231 & 0 &  \\
+cons.conf.idx & 26 & 0 & -50.800 & -41.800 & -26.900 & 0.303 & 447 &  \\
+euribor3m & 316 & 0 & 0.634 & 4.857 & 5.045 & -0.709 & 0 & |r|>0.9 with emp.var.rate, nr.employed \\
+nr.employed & 11 & 0 & 4963.600 & 5191.000 & 5228.100 & -1.044 & 0 & |r|>0.9 with emp.var.rate, euribor3m \\
+duration & 1{,}544 & 0 & 0.000 & 180.000 & 4918.000 & 3.263 & 2{,}963 & heavy right tail; post-outcome: known only after the call ends (UCI note) -> target leakage \\
+\bottomrule
+\end{tabular}

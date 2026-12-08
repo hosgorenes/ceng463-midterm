@@ -1,0 +1,43 @@
+{
+  "candidates": {
+    "AdaBoost": "class_weight=balanced, estimator__learning_rate=0.1, estimator__n_estimators=100",
+    "Decision tree": "ccp_alpha=0.0, class_weight=balanced, criterion=entropy, max_depth=5, min_samples_leaf=10",
+    "Gradient boosting": "class_weight=balanced, estimator__learning_rate=0.05, estimator__n_estimators=300",
+    "Logistic regression": "C=100.0, class_weight=balanced",
+    "Naive Bayes": "clf=CategoricalNB, alpha=2.0, fit_prior=True, num__bin__n_bins=10",
+    "Random forest": "class_weight=balanced_subsample, max_depth=None, max_features=0.5, min_samples_leaf=10",
+    "k-NN": "estimator__n_neighbors=5, estimator__weights=uniform, ratio=0.0"
+  },
+  "decision_threshold": 0.5,
+  "implementation_complexity_scores": {
+    "AdaBoost": 3,
+    "Decision tree": 1,
+    "Gradient boosting": 3,
+    "Logistic regression": 1,
+    "Naive Bayes": 2,
+    "Random forest": 2,
+    "k-NN": 2
+  },
+  "interpretability_scores": {
+    "AdaBoost": 2,
+    "Decision tree": 4,
+    "Gradient boosting": 1,
+    "Logistic regression": 5,
+    "Naive Bayes": 4,
+    "Random forest": 2,
+    "k-NN": 2
+  },
+  "partitions": "stratified 60/20/20 after removing exact duplicates; duration excluded",
+  "refit_on_train_plus_validation": true,
+  "seed": 42,
+  "selected_model": "Decision tree",
+  "selection_rule": "highest weighted multi-criteria score with default weights (Q5d)",
+  "weights": {
+    "implementation": 0.1,
+    "inference_cost": 0.1,
+    "interpretability": 0.15,
+    "performance": 0.4,
+    "robustness": 0.2,
+    "training_cost": 0.05
+  }
+}

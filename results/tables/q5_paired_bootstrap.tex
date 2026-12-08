@@ -1,0 +1,10 @@
+\begin{tabular}{lllrrrrrr}
+\toprule
+model\_A & model\_B & data & n\_rows & B & observed\_diff\_A\_minus\_B & ci95\_low & ci95\_high & share\_resamples\_A\_better \\
+\midrule
+Random forest & Decision tree & validation predictions & 8{,}235 & 5{,}000 & 0.0094 & 0.0028 & 0.0161 & 0.9968 \\
+Random forest & Decision tree & OOF predictions (CV repeat 1) & 24{,}705 & 2{,}000 & 0.0077 & 0.0043 & 0.0115 & 1.0000 \\
+Random forest & Naive Bayes & validation predictions & 8{,}235 & 5{,}000 & 0.0228 & 0.0151 & 0.0305 & 1.0000 \\
+Random forest & Naive Bayes & OOF predictions (CV repeat 1) & 24{,}705 & 2{,}000 & 0.0159 & 0.0116 & 0.0203 & 1.0000 \\
+\bottomrule
+\end{tabular}

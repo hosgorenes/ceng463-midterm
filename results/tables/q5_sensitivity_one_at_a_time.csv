@@ -1,0 +1,7 @@
+criterion,x0,x0.5,x1.5,x2,x3
+performance,Decision tree,Decision tree,Decision tree,Decision tree,Decision tree
+robustness,Decision tree,Decision tree,Decision tree,Decision tree,Decision tree
+interpretability,Decision tree,Decision tree,Decision tree,Decision tree,Decision tree
+training_cost,Decision tree,Decision tree,Decision tree,Decision tree,Decision tree
+inference_cost,Decision tree,Decision tree,Decision tree,Decision tree,Decision tree
+implementation,Decision tree,Decision tree,Decision tree,Decision tree,Decision tree

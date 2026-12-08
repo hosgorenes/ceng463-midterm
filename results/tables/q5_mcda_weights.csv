@@ -1,0 +1,7 @@
+criterion,weight,direction
+performance,0.4,higher better
+robustness,0.2,higher better
+interpretability,0.15,higher better
+training_cost,0.05,lower better
+inference_cost,0.1,lower better
+implementation,0.1,lower better

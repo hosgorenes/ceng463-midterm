@@ -1,0 +1,5 @@
+model,spearman_builtin_vs_perm_f1,spearman_builtin_vs_perm_prauc,top3_builtin,top3_permutation_prauc
+Decision tree,0.615625777594811,0.8053571428571428,"nr.employed, cons.conf.idx, euribor3m","nr.employed, cons.conf.idx, euribor3m"
+Random forest,-0.08596491228070174,0.18947368421052632,"euribor3m, nr.employed, age","nr.employed, pdays, euribor3m"
+AdaBoost,0.5067970282771999,0.07989690721649487,"nr.employed, pdays, poutcome","nr.employed, pdays, contact"
+Gradient boosting,0.743859649122807,0.8421052631578947,"nr.employed, euribor3m, cons.conf.idx","nr.employed, euribor3m, pdays"

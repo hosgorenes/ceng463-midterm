@@ -1,0 +1,9 @@
+\begin{tabular}{l>{\raggedright\arraybackslash}p{5.5cm}llr}
+\toprule
+variant & used\_by & numeric\_steps & categorical\_steps & n\_features\_out \\
+\midrule
+linear & Logistic regression, k-NN, Gaussian NB & impute -> scale & impute -> onehot & 63 \\
+tree & Decision tree, Random forest, AdaBoost, Gradient boosting & impute & impute -> ordinal & 20 \\
+categorical & Categorical NB & impute -> bin & impute -> ordinal -> shift & 20 \\
+\bottomrule
+\end{tabular}

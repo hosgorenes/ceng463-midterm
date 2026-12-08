@@ -1,0 +1,21 @@
+{
+  "Logistic regression": {
+    "file": "q2_logreg",
+    "params": "C=100.0, class_weight=balanced",
+    "cv_macro_f1": 0.6771740614906917,
+    "cv_macro_f1_sd": 0.0065704499823355834
+  },
+  "Naive Bayes": {
+    "file": "q2_naive_bayes",
+    "params": "clf=CategoricalNB, alpha=2.0, fit_prior=True, num__bin__n_bins=10",
+    "cv_macro_f1": 0.6870350391766572,
+    "cv_macro_f1_sd": 0.00671587028173882
+  },
+  "k-NN": {
+    "file": "q2_knn",
+    "params": "estimator__n_neighbors=5, estimator__weights=uniform, ratio=0.0",
+    "cv_macro_f1": 0.6580710345741747,
+    "cv_macro_f1_sd": 0.007269510100275779
+  },
+  "strongest_non_tree": "Naive Bayes"
+}
